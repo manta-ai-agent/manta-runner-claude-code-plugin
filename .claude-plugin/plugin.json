@@ -1,0 +1,25 @@
+{
+  "name": "manta",
+  "version": "0.1.0",
+  "description": "Test web apps with Manta from Claude Code: run test plans, explore pages (also on localhost) and read the results.",
+  "author": { "name": "Manta AI", "url": "https://mantaai.co" },
+  "homepage": "https://mantaai.co/docs/connect-an-ai-agent",
+  "repository": "https://github.com/manta-ai-agent/manta-runner-claude-code-plugin",
+  "keywords": ["testing", "qa", "e2e", "browser", "mcp"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Manta API key",
+      "description": "Create one in Manta under Settings → AI agents. Add \"Start runs\" to run tests, and \"Manage personal environments\" to test localhost apps.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "manta": {
+      "command": "npx",
+      "args": ["-y", "@mantaai/mcp"],
+      "env": { "MANTA_API_KEY": "${user_config.api_key}" }
+    }
+  }
+}

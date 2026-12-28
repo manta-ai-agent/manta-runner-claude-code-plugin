@@ -1,0 +1,12 @@
+{
+  "name": "manta-ai",
+  "description": "Manta AI plugins for Claude Code",
+  "owner": { "name": "Manta AI" },
+  "plugins": [
+    {
+      "name": "manta",
+      "source": "./",
+      "description": "Test web apps with Manta from Claude Code: run test plans, explore pages (also on localhost) and read the results."
+    }
+  ]
+}
