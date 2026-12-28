@@ -40,3 +40,7 @@ Runs click, type and submit forms in the app under test, and use Manta credits. 
 Only configuration: it starts the [`@mantaai/mcp`](https://www.npmjs.com/package/@mantaai/mcp) launcher with your key. The launcher and the runner update separately, so most Manta releases need no plugin update.
 
 More: [How to connect an AI agent to Manta](https://mantaai.co/docs/connect-an-ai-agent)
+
+## License
+
+[MIT](LICENSE), © 2026 Manta AI Limited. It covers this plugin only, not the Manta service or the Manta runner.

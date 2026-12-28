@@ -5,6 +5,7 @@
   "author": { "name": "Manta AI", "url": "https://mantaai.co" },
   "homepage": "https://mantaai.co/docs/connect-an-ai-agent",
   "repository": "https://github.com/manta-ai-agent/manta-runner-claude-code-plugin",
+  "license": "MIT",
   "keywords": ["testing", "qa", "e2e", "browser", "mcp"],
   "userConfig": {
     "api_key": {
